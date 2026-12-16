@@ -1,0 +1,24 @@
+{
+    "firstName": "Anil Kumar",
+    "lastName": "Basam",
+    "dob": "01-01-2010",
+    "addresses": [
+        {
+            "type": "permanent",
+            "doorNo": "1-566",
+            "streetName": "Gandhi Nagar",
+            "city": "Hyderabad"
+        },
+        {
+            "type": "temporary",
+            "doorNo": "1-566",
+            "streetName": "Gandhi Nagar",
+            "city": "Hyderabad"   
+        }
+    ],
+    "skills": {
+        "OS": "Linux"
+        "IDE": "VsCode"
+        "CM": "Ansible"
+    }
+}
