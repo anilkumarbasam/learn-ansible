@@ -1,0 +1,22 @@
+- name: course information
+  hosts: local
+  connection: local
+  vars:
+    course: "AIops with Devsecops on AWS" #String
+    duration: 150 # number
+    is_live_session: true # boolean
+    topics: # list
+    - Linux
+    - Shell
+    - ansible
+    - Terraform
+    more_details: # dictionary/map
+      trainer: anilkumar
+      months: 4
+    exact_duration_in_months: 4.5
+  tasks:
+  - name: print info and type
+    debug:
+      msg: |
+        name: "{{ course }} : {{ course | type_debug }}"
+      
