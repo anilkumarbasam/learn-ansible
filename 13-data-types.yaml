@@ -19,4 +19,10 @@
     debug:
       msg: |
         name: "{{ course }} : {{ course | type_debug }} "
+        duration: {{ duration_in_hrs }} : {{ duration_in_hrs | type_debug }} "
+        is_live: {{ is_live_sessions }} : {{ is_live_sessions | type_debug }} "
+        topics are: {{ topics }} : : {{ topics | type_debug }} "
+        more_details: {{ more_details }} : {{ topics | type_debug }} "
+        
+        
       
