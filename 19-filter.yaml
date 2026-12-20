@@ -3,6 +3,10 @@
   connection: local
   vars:
     topics: Linux, Shell, Ansible, Terraform, Docker
+  - names:
+     Anilkumar
+     Basam
+     Naidu
   tasks: 
   - name: print the name
     debug:
@@ -10,4 +14,7 @@
 
   - name: convert String to list
     debug:
-      msg: "Topics are: {{ topics | split (',') }}"
+      msg: "Topics are: {{ topics | split (',') | trim }}"
+  - name: convert list to String
+    debug: 
+      msg: "Full name: {{ names | join(' ') }}"
