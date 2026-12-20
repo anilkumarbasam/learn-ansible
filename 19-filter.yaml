@@ -2,12 +2,12 @@
   hosts: localhost
   connection: local
   vars:
-    topics: "Linux, Shell, Ansible, Terraform, Docker"
+    topics: Linux, Shell, Ansible, Terraform, Docker
   tasks: 
   - name: print the name
     debug:
       msg: "Hi, {{ person_name | default('anilkumar') }}"
 
-- name: convert String to list
-  debug:
-    msg: "Topics are: {{ topics | split (',') }}"
+  - name: convert String to list
+    debug:
+      msg: "Topics are: {{ topics | split (',') }}"
