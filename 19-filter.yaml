@@ -3,10 +3,10 @@
   connection: local
   vars:
     topics: Linux, Shell, Ansible, Terraform, Docker
-  names:
-     Anilkumar
-     Basam
-     Naidu
+    names:
+    - Anilkumar
+    - Basam
+    - Naidu
   tasks: 
   - name: print the name
     debug:
