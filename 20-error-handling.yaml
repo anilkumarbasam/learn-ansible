@@ -4,4 +4,10 @@
   become: yes
   tasks:
   - name: check roboshop user exist or not
-    command: Id roboshop # Linux command, when there is no ansible module
+    command: id roboshop # Linux command, when there is no ansible module
+    register: user_output
+    ignore_errors: true
+
+  - name: print the output
+    debug:
+      msg: "{{ user_output }}"
