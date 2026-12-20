@@ -1,0 +1,7 @@
+- name: demo on filters
+  hosts: localhost
+  connection: local
+  tasks: 
+  - name: print the name
+    debug:
+      msg: "Hi, {{ person_name | default(anilkumar) }}"
