@@ -1,9 +1,8 @@
 - name: create user
-  connection: localhost
-  hosts: local  
+  connection: local
+  hosts: localhost
   become: yes
   tasks:
   - name: create user
     user: 
       name: roboshop #user add roboshop
-      
