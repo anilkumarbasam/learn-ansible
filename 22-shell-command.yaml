@@ -10,3 +10,7 @@
   - name: print the output
     debug:
       msg: "{{ ec2_user_output }}"
+
+  - name: single command to work
+    command: free
+    register:ec2_user_output
